@@ -1,0 +1,4 @@
+models
+data/training/*
+!data/training/README.md
+.git
